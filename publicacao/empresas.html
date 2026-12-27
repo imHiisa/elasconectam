@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcerias para empresas · ElasConectam</title>
+<link rel="stylesheet" href="./empresas.css">
+<link rel="stylesheet" href="./site-ui.css">
+<link rel="icon" type="image/png" href="./favicon.png"><meta name="description" content="Conheça as formas de parceria com o ElasConectam."></head>
+<body>
+<header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="ElasConectam, início">
+        <img src="./logo-160.png" width="160" height="160" alt="">
+        <span class="brand-name"><span class="alt">E</span><span class="alt">l</span>a<span class="alt">s</span><span class="alt">C</span>o<span class="alt">n</span><span class="alt">e</span><span class="alt">c</span><span class="alt">t</span>a<span class="alt">m</span></span>
+      </a>
+      <nav class="nav-links" id="primary-nav" aria-label="Navegação principal">
+        <a href="oportunidades.html">Oportunidades</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="conectar.html">Conectar</a><a href="empresas.html" aria-current="page">Para empresas</a>
+        
+      </nav>
+      <div class="header-controls">
+        <div class="notification-wrap"><button class="notification-button" type="button" aria-label="Notificações: uma demonstração" aria-expanded="false" aria-controls="home-notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg><span class="notification-dot">1</span></button><div class="notification-popover" id="home-notifications" hidden><div class="notification-panel-head"><strong>Notificações</strong><span class="notification-unread-label" data-unread-label></span></div><div class="notification-list" data-notification-list aria-live="polite"></div><p class="notification-empty" data-notification-empty hidden>Você não tem novas notificações.</p><div class="notification-panel-footer"><button type="button" data-mark-all>Marcar todas como lidas</button></div></div></div>
+        <div class="login-wrap"><button class="account-link" type="button" aria-label="Abrir opções de login" aria-expanded="false" aria-controls="login-popover">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="login-disc" cx="12" cy="12" r="12"></circle><circle class="login-person" cx="12" cy="8.2" r="3"></circle><path class="login-person" d="M6.8 18.8c.55-2.8 2.2-4.2 5.2-4.2s4.65 1.4 5.2 4.2"></path></svg>
+        </button><div class="login-popover" id="login-popover" hidden><strong>Meu espaço</strong><p>Acesse seu perfil e seus favoritos nesta demonstração.</p><a href="meu-espaco.html">Acessar Meu espaço <span aria-hidden="true">→</span></a></div></div>
+      </div>
+      <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+<main id="conteudo" class="partner-main">
+  <div class="wrap">
+    <section class="partner-hero" aria-labelledby="partner-title">
+      <div class="partner-copy">
+        <p class="partner-eyebrow">ElasConectam · Empresas</p>
+        <h1 id="partner-title">Construa uma <span>parceria.</span></h1>
+        <p>Sua empresa pode compartilhar oportunidades, oferecer cursos ou apoiar eventos e conexões profissionais para mulheres.</p>
+        <a class="partner-cta" href="#propor">Propor parceria <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="partner-art" aria-hidden="true">
+        <svg viewBox="0 0 320 270" fill="none">
+          <circle cx="160" cy="135" r="100" fill="#ff7a6e"/>
+          <g class="partner-orbit">
+            <circle cx="160" cy="135" r="119" pathLength="360" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-dasharray="1.5 4.5"/>
+          </g>
+          <image href="./Imagem-%20Para%20empresas.png" x="83" y="84" width="154" height="102" preserveAspectRatio="xMidYMid meet"/>
+        </svg>
+      </div>
+    </section>
+    <section class="partner-benefits" aria-label="Formas de participar">
+      <article><strong>01 · Vagas</strong>Divulgação de vagas e programas de carreira.</article>
+      <article><strong>02 · Formação</strong>Oferta de cursos e bolsas.</article>
+      <article><strong>03 · Conexões</strong>Organização de eventos e mentorias.</article>
+    </section>
+    <section class="form-card" id="propor" aria-labelledby="form-title">
+      <h2 id="form-title">Propor parceria</h2>
+      <form id="partner-form">
+        <label>Nome da empresa<input name="company" required maxlength="120"></label>
+        <label>Nome do contato<input name="contact" required maxlength="100"></label>
+        <label>E-mail de contato<input name="email" type="email" required></label>
+        <label>Tipo de parceria<select name="type" required><option value="">Selecione</option><option>Vagas</option><option>Cursos e bolsas</option><option>Eventos e mentorias</option><option>Outra</option></select></label>
+        <label>Conte sobre a proposta<textarea name="message" required rows="4" maxlength="1500"></textarea></label>
+        <button type="submit">Registrar proposta demonstrativa</button>
+        <small>Esta demonstração salva a proposta apenas neste navegador.</small>
+        <p id="partner-status" role="status"></p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="ElasConectam, voltar ao início"><img src="./logo-160.png" width="160" height="160" alt=""><span class="brand-name"><span class="alt">E</span><span class="alt">l</span>a<span class="alt">s</span><span class="alt">C</span>o<span class="alt">n</span><span class="alt">e</span><span class="alt">c</span><span class="alt">t</span>a<span class="alt">m</span></span></a>
+        <nav class="footer-nav" aria-label="Navegação do rodapé"><a href="oportunidades.html">Oportunidades</a><a href="cursos.html">Cursos</a><a href="conectar.html">Conectar</a><a href="empresas.html">Para empresas</a></nav>
+      </div>
+      <div class="footer-bottom"><span>ElasConectam</span><span>Conexões que abrem oportunidades para mulheres.</span></div>
+    </div>
+  </footer>
+<script>
+(() => {
+  const menu = document.querySelector('.menu-button'), nav = document.querySelector('.nav-links');
+  menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    nav.classList.toggle('is-open', open);
+  });
+  [['.notification-button','#home-notifications','.notification-wrap'],['.account-link','#login-popover','.login-wrap']].forEach(([button,panel,wrap]) => {
+    const b=document.querySelector(button), p=document.querySelector(panel);
+    b.addEventListener('click',()=>{const open=p.hidden;p.hidden=!open;b.setAttribute('aria-expanded',String(open));});
+    document.addEventListener('click',e=>{if(!e.target.closest(wrap)){p.hidden=true;b.setAttribute('aria-expanded','false');}});
+  });
+})();
+</script>
+<script>
+    document.querySelector("#partner-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const proposal = Object.fromEntries(new FormData(form));
+      const status = document.querySelector("#partner-status");
+      try {
+        const key = "elasconectam-parcerias-demo";
+        const proposals = JSON.parse(localStorage.getItem(key) || "[]");
+        proposals.push({ ...proposal, date: new Date().toISOString() });
+        localStorage.setItem(key, JSON.stringify(proposals));
+        status.textContent = "Proposta registrada neste navegador.";
+        form.reset();
+      } catch { status.textContent = "Não foi possível registrar a proposta."; }
+    });
+  </script>
+<script>(()=>{const key="elasconectam-notifications-demo",panel=document.querySelector(".notification-popover"),list=panel?.querySelector("[data-notification-list]"),empty=panel?.querySelector("[data-notification-empty]"),badge=document.querySelector(".notification-dot"),unreadLabel=panel?.querySelector("[data-unread-label]");if(!panel||!list)return;const seed=[{id:"welcome",title:"Bem-vinda ao ElasConectam!",message:"Explore vagas, cursos, eventos e conversas para dar seu próximo passo.",time:"Agora",read:false},{id:"profile",title:"Seu espaço profissional",message:"Complete seu perfil para reunir interesses, favoritos e publicações.",time:"Hoje",read:false},{id:"community",title:"A comunidade está aberta",message:"Compartilhe uma dúvida ou deixe um comentário no fórum.",time:"Hoje",read:false}];const read=()=>{try{const value=localStorage.getItem(key);if(value!==null)return JSON.parse(value)}catch{}return seed};const write=items=>{try{localStorage.setItem(key,JSON.stringify(items))}catch{}};let items=read();if(!Array.isArray(items))items=seed;const render=()=>{list.replaceChildren();const unread=items.filter(item=>!item.read).length;if(badge){badge.textContent=String(unread);badge.hidden=unread===0;document.querySelector(".notification-button")?.setAttribute("aria-label",unread?`Notificações: ${unread} não lidas`:"Notificações")}if(unreadLabel)unreadLabel.textContent=unread?`${unread} não lida${unread===1?"":"s"}:`:"Tudo lido";empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement("article");row.className="notification-item"+(item.read?"":" is-unread");const heading=document.createElement("h3");heading.textContent=item.title;const message=document.createElement("p");message.textContent=item.message;const time=document.createElement("time");time.textContent=item.time||"Agora";const actions=document.createElement("div");actions.className="notification-actions";if(!item.read){const mark=document.createElement("button");mark.type="button";mark.textContent="Marcar como lida";mark.addEventListener("click",()=>{items=items.map(current=>current.id===item.id?{...current,read:true}:current);write(items);render()});actions.append(mark)}const remove=document.createElement("button");remove.type="button";remove.textContent="Apagar";remove.setAttribute("aria-label",`Apagar notificação: ${item.title}`);remove.addEventListener("click",()=>{items=items.filter(current=>current.id!==item.id);write(items);render()});actions.append(remove);row.append(heading,message,time,actions);list.append(row)})};panel.querySelector("[data-mark-all]")?.addEventListener("click",()=>{items=items.map(item=>({...item,read:true}));write(items);render()});window.addEventListener("storage",event=>{if(event.key===key){items=read();render()}});render()})();</script>
+<script src="./accessibility.js"></script>
+<script defer src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
