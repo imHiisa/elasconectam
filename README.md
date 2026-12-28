@@ -40,10 +40,7 @@ O VLibras depende de conexão com o serviço externo. Para uso real, seriam nece
 
 ## Publicação na HostGator
 
-1. No cPanel, abra o Gerenciador de arquivos e localize a pasta raiz do domínio em **Domínios**.
-2. Envie os arquivos do projeto para essa pasta, preservando a estrutura de diretórios.
-3. Confira se `index.html`, `pitch.html` e `Pitch Elas Conectam.mp4` estão diretamente na raiz do domínio.
-4. Abra o site e teste a navegação, os filtros e a reprodução do vídeo na página do pitch.
+O ElasConectam está publicado na HostGator e pode ser acessado pelo [**o site oficial**](https://isabelledasilvamende1797865468762.2210102.meusitehostgator.com.br/)
 
 As pastas `Charlevoix/`, `lokeya/` e `imagens/` devem permanecer junto aos arquivos HTML. O vídeo deve ficar ao lado de `pitch.html`.
 
