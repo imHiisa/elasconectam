@@ -38,7 +38,7 @@
     status.setAttribute("role", "status");
     const update = () => {
       const done = !!profile() && read().some(item => item.course === course);
-      button.textContent = done ? "Curso concluído" : "Concluir curso (demo)";
+      button.textContent = done ? "Curso concluído" : "Concluir curso";
       button.disabled = done;
     };
     button.addEventListener("click", () => {
