@@ -15,7 +15,7 @@ Abra `index.html` no navegador ou publique os arquivos juntos em uma hospedagem 
 - `conectar.html` — temas, eventos e comunidade.
 - `meu-espaco.html` — perfil e interesses locais.
 - `empresas.html` — proposta de parceria demonstrativa.
-- `pitch.html` — roteiro de apresentação oral de aproximadamente 2 a 3 minutos.
+- `pitch.html` — roteiro de apresentação oral de até 5 minutos.
 
 ## Funcionamento
 
