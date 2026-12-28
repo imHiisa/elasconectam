@@ -49,7 +49,7 @@
   const tools = document.createElement("nav");
   tools.className = "access-tools";
   tools.setAttribute("aria-label", "Acessibilidade");
-  tools.innerHTML = '<strong>Acessibilidade</strong><button type="button" data-size="-1" aria-label="Diminuir texto">A−</button><button type="button" data-size="1" aria-label="Aumentar texto">A+</button><button type="button" data-size="0">Texto padrão</button><button type="button" data-contrast aria-pressed="false">◐ Alto contraste</button><a data-skip>Ir para o conteúdo</a>';
+  tools.innerHTML = '<strong>Acessibilidade</strong><button type="button" data-size="-1" aria-label="Diminuir texto">A−</button><button type="button" data-size="1" aria-label="Aumentar texto">A+</button><button type="button" data-size="0">Texto padrão</button><button type="button" data-contrast aria-pressed="false"><svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg> Alto contraste</button><a data-skip>Ir para o conteúdo</a>';
   tools.querySelector("[data-skip]").href = "#" + main.id;
   tools.querySelector("[data-skip]").addEventListener("click", () => main.focus());
   const root = document.documentElement;

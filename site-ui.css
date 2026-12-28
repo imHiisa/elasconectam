@@ -167,5 +167,66 @@ button:has(> .filter-clear-icon) { display:inline-flex; align-items:center; just
 }
 .affirmative-strip .pcd-icon { margin-left:.1rem; }
 
+/* Responsive layout and vector icons */
+.inline-icon { display:inline-block; width:1.15em; height:1.15em; flex:none; vertical-align:-.18em; }
+.menu svg, .menu-button svg { width:1.3rem; height:1.3rem; }
+.topic-links .inline-icon { width:1.1rem; height:1.1rem; }
+.topic-heading .inline-icon { width:1.25rem; height:1.25rem; }
+.save-job::before {
+  content:""; display:inline-block; width:1em; height:1em; margin-right:.35em;
+  vertical-align:-.15em; background:currentColor;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M21 8.5c0 4.5-9 11-9 11s-9-6.5-9-11a4.5 4.5 0 0 1 9-1.5 4.5 4.5 0 0 1 9 1.5Z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+@media (max-width: 960px) {
+  html, body { max-width:100%; }
+  html { overflow-x:clip; }
+  header .nav {
+    position:relative; display:flex; flex-wrap:nowrap; justify-content:flex-start;
+    align-items:center; gap:.65rem; min-height:4.4rem;
+  }
+  header .brand { flex:0 0 auto; }
+  header .brand .brand-name { display:none; }
+  header .header-controls { display:flex; align-items:center; gap:.4rem; margin-left:auto; order:1; }
+  header .menu, header .menu-button {
+    display:inline-grid; place-items:center; flex:none; order:2;
+    width:2.75rem; height:2.75rem; min-width:2.75rem; min-height:2.75rem;
+  }
+  header .nav :is(.links,.nav-links) {
+    position:absolute; top:100%; left:0; right:0; z-index:40;
+    display:none; gap:0; padding:.6rem 1rem 1rem;
+    border:1px solid #ded2eb; border-radius:0 0 1rem 1rem; background:#fff9f6;
+    box-shadow:0 .7rem 1.3rem #35104e18;
+  }
+  header .nav :is(.links,.nav-links).is-open { display:grid; }
+  header .nav :is(.links,.nav-links) a { min-height:2.8rem; }
+  header .notification-button, header .account-link { width:2.65rem; height:2.65rem; min-height:2.65rem; min-width:2.65rem; }
+  header :is(.notification-popover,.login-popover) { right:0; max-width:calc(100vw - 2rem); }
+  .wrap, main, main :is(section,article,aside,form,div) { min-width:0; }
+  main :is(img,video,iframe) { max-width:100%; }
+  html .access-tools { justify-content:center; gap:.15rem .45rem; padding:.35rem .6rem; }
+}
+@media (max-width: 700px) {
+  :root { --gutter:1.1rem; --page-gutter:1.1rem; }
+  main :is(.hero-grid,.connect-hero,.learn-hero-grid,.opportunity-hero,.pitch-hero-grid,.about-hero-grid,.about-origin-grid,.about-values-grid,.intro,.learn-grid,.connect-grid,.space-layout,.dashboard,.profile-layout,.account-intro,.auth-card,.partner-hero,.partner-hero-grid,.filter-grid,.resource-filters,.forum-toolbar,.forum-layout,.job-list,.grid,.path-grid,.resource-grid,.connection-grid,.events-grid,.steps-grid,.learn-list,.connect-panel,.pitch-cards,.home-summary-grid,.hero-summaries) {
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+  main :is(.hero-grid,.connect-hero,.learn-hero-grid,.opportunity-hero,.pitch-hero-grid,.about-hero-grid,.intro) { gap:1.25rem; }
+  main :is(h1,h2,h3,p) { overflow-wrap:break-word; }
+  main h1 { font-size:clamp(2.45rem,10vw,4rem) !important; line-height:1.08 !important; max-width:100% !important; }
+  main h2 { line-height:1.13; }
+  main :is(.hero-actions,.hero-buttons,.connect-actions,.pitch-actions,.hero-actions-row,.job-actions,.resource-search-row) { flex-wrap:wrap; }
+  main .category-rail { grid-auto-flow:row; grid-auto-columns:auto; grid-template-columns:minmax(0,1fr); overflow:visible; padding-bottom:0; }
+  main :is(.category-card,.card,.learn-card,.event-card,.connection-card,.resource-card,.job-card) { width:100%; min-width:0; }
+  main .category-card { min-height:0; padding:1.25rem; }
+  main :is(.hero-visual,.hero-art,.intro-image,.about-art,.learn-hero-art) { width:100%; max-width:100%; margin-inline:0; }
+  main :is(.search,.search-panel,.learn-search) { grid-template-columns:minmax(0,1fr); }
+  main :is(.search,.search-panel,.learn-search) .button { width:100%; }
+  main :is(.hero-actions,.connect-actions,.pitch-actions) { gap:.65rem; }
+  main :is(.hero-actions,.connect-actions) .button { min-width:0; }
+  footer .footer-top, footer .footer-bottom { align-items:flex-start; }
+  footer .footer-nav { width:100%; gap:.75rem 1rem; }
+  html .access-tools { font-size:.72rem; }
+}
+
 .search-icon { width:1.1rem; height:1.1rem; flex:none; vertical-align:middle; }
 #search-form button:has(.search-icon) { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; }
