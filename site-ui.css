@@ -215,9 +215,9 @@ button:has(> .filter-clear-icon) { display:inline-flex; align-items:center; just
   main h1 { font-size:clamp(2.45rem,10vw,4rem) !important; line-height:1.08 !important; max-width:100% !important; }
   main h2 { line-height:1.13; }
   main :is(.hero-actions,.hero-buttons,.connect-actions,.pitch-actions,.hero-actions-row,.job-actions,.resource-search-row) { flex-wrap:wrap; }
-  main .category-rail { grid-auto-flow:row; grid-auto-columns:auto; grid-template-columns:minmax(0,1fr); overflow:visible; padding-bottom:0; }
+
   main :is(.category-card,.card,.learn-card,.event-card,.connection-card,.resource-card,.job-card) { width:100%; min-width:0; }
-  main .category-card { min-height:0; padding:1.25rem; }
+
   main :is(.hero-visual,.hero-art,.intro-image,.about-art,.learn-hero-art) { width:100%; max-width:100%; margin-inline:0; }
   main :is(.search,.search-panel,.learn-search) { grid-template-columns:minmax(0,1fr); }
   main :is(.search,.search-panel,.learn-search) .button { width:100%; }
@@ -230,3 +230,51 @@ button:has(> .filter-clear-icon) { display:inline-flex; align-items:center; just
 
 .search-icon { width:1.1rem; height:1.1rem; flex:none; vertical-align:middle; }
 #search-form button:has(.search-icon) { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; }
+
+
+/* Center the panel and keep cards at a readable width. */
+main .wrap.opportunities-shell {
+  width:min(var(--page-width, 76rem), calc(100% - 2 * var(--page-gutter, 1.1rem)));
+  max-width:100%; margin-inline:auto; box-sizing:border-box;
+  padding:clamp(1.25rem, 4vw, 4rem); border-radius:clamp(1.25rem, 3vw, 2rem);
+  container-type:inline-size;
+}
+.opportunities-shell .section-heading {
+  display:flex; flex-wrap:nowrap; align-items:end; justify-content:space-between;
+  gap:2rem;
+}
+.opportunities-shell .section-heading > * { min-width:0; }
+.opportunities-shell .category-rail {
+  display:flex; flex-flow:row nowrap; align-items:stretch;
+  gap:1rem; overflow-x:auto; overflow-y:hidden; padding:.3rem .15rem 1rem;
+  scroll-snap-type:x mandatory; overscroll-behavior-x:contain;
+  scrollbar-width:thin; scrollbar-color:#7c3aed #d9c4fa;
+}
+.opportunities-shell .category-card {
+  flex:0 0 clamp(18rem, 32vw, 22rem);
+  width:auto; min-width:0; min-height:17rem; box-sizing:border-box;
+}
+.opportunities-shell .rail-hint {
+  display:flex; align-items:center; gap:.75rem; margin:.65rem 0 0;
+  color:#514b58; font-size:.85rem;
+}
+.opportunities-shell .rail-hint::before {
+  content:""; width:2rem; height:1px; background:currentColor; flex:none;
+}
+@container (max-width: 42rem) {
+  .opportunities-shell .section-heading > p { display:none; }
+}
+@media (max-width:700px) {
+  .opportunities-shell .section-heading { margin-bottom:1.5rem; }
+  .opportunities-shell .section-heading > p { display:none; }
+  .opportunities-shell .category-card { flex-basis:85%; padding:1.25rem; }
+}
+/* Allow shared headings and columns to shrink without overlapping. */
+.section-heading > * { min-width:0; }
+.section-heading { flex-wrap:wrap; }
+.section-heading :is(h2,h3,p) { overflow-wrap:break-word; }
+@media (min-width:701px) and (max-width:900px) {
+  main :is(.learn-grid,.connect-grid,.about-hero-grid,.about-origin-grid,.about-values-grid,.pitch-hero-grid,.partner-hero-grid) {
+    grid-template-columns:minmax(0,1fr);
+  }
+}
