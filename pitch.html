@@ -351,7 +351,16 @@
 @media(max-width:800px){ .pitch-hero-grid,.pitch-cards { grid-template-columns:1fr; } .pitch-video { max-width:42rem; width:100%; } }
 @media(prefers-reduced-motion:reduce){ .pitch-card,.pitch-primary { transition:none; } .pitch-card:hover,.pitch-primary:hover { transform:none; } }
 .pitch-project-links{margin-top:1.5rem;padding-top:1rem;border-top:2px solid #a58ae0}.pitch-project-links p{margin:0;color:#40334f}.pitch-project-links .pitch-actions{margin-top:.8rem}</style>
-</head><body>
+<style>
+.project-pitch-callout { background:#e4d5fa; }
+.project-pitch-callout .button, .pitch-actions .pitch-primary {
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:.55rem; width:fit-content; max-width:100%; line-height:1.25;
+}
+.project-pitch-callout .button .inline-icon, .pitch-actions .pitch-primary .inline-icon {
+  display:block; width:1.15rem; height:1.15rem; flex:0 0 1.15rem;
+}
+</style></head><body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a><header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="index.html" aria-label="ElasConectam, início">
