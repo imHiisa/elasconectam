@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-labelledby="title desc">
+<title id="title">Caminhos conectados</title>
+<desc id="desc">Composição abstrata de caminhos coloridos que convergem em uma rede.</desc>
+<defs>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#fff1e6"/><stop offset="1" stop-color="#ffd1d7"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#7c3aed" opacity=".35"/></pattern>
+</defs>
+<rect x="14" y="16" width="532" height="448" rx="42" fill="url(#panel)"/>
+<rect x="35" y="36" width="490" height="408" rx="30" fill="url(#dots)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M55 331 C140 331 121 105 245 105 S369 290 497 186" stroke="#35104e" stroke-width="32"/>
+ <path d="M55 331 C140 331 121 105 245 105 S369 290 497 186" stroke="#7c3aed" stroke-width="21"/>
+ <path d="M69 145 C171 145 175 384 297 384 S407 241 503 326" stroke="#35104e" stroke-width="32"/>
+ <path d="M69 145 C171 145 175 384 297 384 S407 241 503 326" stroke="#ff7a6e" stroke-width="21"/>
+ <path d="M101 397 C177 397 191 239 277 239 S395 100 470 91" stroke="#35104e" stroke-width="32"/>
+ <path d="M101 397 C177 397 191 239 277 239 S395 100 470 91" stroke="#c7f214" stroke-width="21"/>
+</g>
+<g stroke="#35104e" stroke-width="5">
+ <circle cx="69" cy="145" r="19" fill="#ff7a6e"/>
+ <circle cx="55" cy="331" r="19" fill="#7c3aed"/>
+ <circle cx="101" cy="397" r="19" fill="#c7f214"/>
+ <circle cx="470" cy="91" r="19" fill="#c7f214"/>
+ <circle cx="497" cy="186" r="19" fill="#7c3aed"/>
+ <circle cx="503" cy="326" r="19" fill="#ff7a6e"/>
+</g>
+<circle cx="277" cy="239" r="28" fill="#fff9f6" stroke="#35104e" stroke-width="5"/>
+<circle cx="277" cy="239" r="11" fill="#7c3aed"/>
+</svg>

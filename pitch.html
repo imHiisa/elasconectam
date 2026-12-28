@@ -309,11 +309,11 @@
     .category-card{transition:transform var(--medium) var(--ease),background-color var(--medium) var(--ease),box-shadow var(--medium) var(--ease)}.category-card:hover{transform:translateY(-4px);background:#fff;box-shadow:0 .8rem 1.8rem rgba(53,16,78,.1)}.category-card:hover::before,.category-card:focus-visible::before{width:calc(100% - 3rem)}.category-card .link-arrow{margin-top:0}.category-card .link-arrow [aria-hidden="true"]{display:inline-block;transition:transform var(--medium) var(--ease)}.category-card:hover .link-arrow [aria-hidden="true"]{transform:translate(3px,-2px)}
     @media(max-width:700px){.category-rail{grid-auto-columns:min(84vw,22rem)}.category-card{min-height:17rem;gap:1rem;padding:1.25rem}}
     @media(prefers-reduced-motion:reduce){.notification-button,.home-summary-card{transition:none}}
-  
+
     .hero h1{line-height:1.02}.hero-mark{vertical-align:-.04em;padding-top:.04em;padding-bottom:.07em}
-  
+
     footer.footer,footer.site-footer{background-color:#000!important;color:#fff!important}.footer .brand-name,.site-footer .brand-name{color:#fff!important}.footer-nav a,.site-footer .footer-nav a{color:#fff!important}.footer-bottom{color:rgba(255,255,255,.82)!important;border-color:rgba(255,255,255,.25)!important}
-  
+
     .footer-nav a,.site-footer .footer-nav a{transition:color .22s ease,transform .22s ease}.footer-nav a:hover,.site-footer .footer-nav a:hover{color:var(--lima)!important;transform:translateY(-2px)}.footer-nav a:focus-visible,.site-footer .footer-nav a:focus-visible{color:var(--lima)!important}
   .notification-popover{width:min(22rem,calc(100vw - 2rem));max-height:min(34rem,calc(100vh - 6rem));overflow:auto;padding:0!important;border-radius:1rem!important;background:#fff!important;color:#25232A!important}.notification-panel-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.1rem;border-bottom:1px solid rgba(37,35,42,.12);background:#fff}.notification-panel-head strong{font-size:1rem}.notification-unread-label{color:#706978;font-size:.72rem}.notification-list{display:grid}.notification-item{position:relative;padding:.9rem 1.1rem;border-bottom:1px solid rgba(37,35,42,.1);background:#fff}.notification-item.is-unread{background:#F8F4FC}.notification-item.is-unread::before{position:absolute;top:1.15rem;left:.5rem;width:.4rem;height:.4rem;border-radius:50%;background:#7C3AED;content:""}.notification-item h3{margin:0 0 .25rem;font-size:.88rem;line-height:1.3}.notification-item p{margin:0;color:#514B58;font-size:.78rem;line-height:1.45}.notification-item time{display:block;margin-top:.35rem;color:#706978;font-size:.68rem}.notification-actions{display:flex;gap:.85rem;margin-top:.55rem}.notification-actions button,.notification-panel-footer button{padding:0;border:0;background:transparent;color:#7C3AED;font:700 .72rem var(--body);cursor:pointer}.notification-actions button:hover,.notification-panel-footer button:hover{text-decoration:underline}.notification-empty{margin:0;padding:1.5rem 1.1rem;color:#514B58;font-size:.88rem;text-align:center}.notification-panel-footer{padding:.75rem 1.1rem;border-top:1px solid rgba(37,35,42,.1);text-align:center}.notification-panel-footer button{font-size:.8rem}.notification-dot[hidden]{display:none!important}.notification-dot{font-size:.62rem!important}.pitch-project-links{margin-top:1.5rem;padding-top:1rem;border-top:2px solid #a58ae0}.pitch-project-links p{margin:0;color:#40334f}.pitch-project-links .pitch-actions{margin-top:.8rem}</style><link rel="stylesheet" href="./site-ui.css">
 <style>
@@ -333,12 +333,12 @@
 .pitch-video::before,.pitch-video::after { position:absolute; content:""; width:65%; aspect-ratio:1; border-radius:50%; pointer-events:none; }
 .pitch-video::before { background:#c7f214; transform:translate(-15%,12%); }
 .pitch-video::after { border:2px dashed #7c3aed; transform:translate(-15%,12%) scale(1.12); }
-.pitch-poster { position:relative; z-index:1; display:grid; justify-items:center; gap:.6rem; text-align:center; color:#35104e; }
+.pitch-poster { text-decoration:none; position:relative; z-index:1; display:grid; justify-items:center; gap:.6rem; text-align:center; color:#35104e; }
 .pitch-play { display:grid; place-items:center; width:clamp(4rem,8vw,7rem); aspect-ratio:1; border-radius:50%; background:#7c3aed; color:white; box-shadow:0 8px 20px #35104e30; }
 .pitch-play svg { width:40%; height:40%; }
 .pitch-poster small { font-weight:700; background:#fff9f6; padding:.3rem .85rem; border-radius:99px; }
 .pitch-video.has-video::before,.pitch-video.has-video::after { display:none; }
-.pitch-video iframe { position:relative; z-index:2; width:100%; height:100%; border:0; }
+.pitch-video video { position:relative; z-index:2; display:block; width:100%; height:100%; object-fit:contain; background:#17121e; }
 .pitch-content { padding:clamp(3rem,6vw,5rem) 0; }
 .pitch-content h2 { color:#35104e; margin:0 0 1.5rem; font-size:clamp(2rem,4vw,3.5rem); line-height:1.1; }
 .pitch-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
@@ -362,7 +362,7 @@
         <a href="oportunidades.html">Oportunidades</a>
         <a href="cursos.html">Cursos</a>
         <a href="conectar.html">Conectar</a><a href="empresas.html">Para empresas</a>
-        
+
       </nav>
       <div class="header-controls">
         <div class="notification-wrap"><button class="notification-button" type="button" aria-label="Notificações: uma demonstração" aria-expanded="false" aria-controls="home-notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg><span class="notification-dot">1</span></button><div class="notification-popover" id="home-notifications" hidden><div class="notification-panel-head"><strong>Notificações</strong><span class="notification-unread-label" data-unread-label></span></div><div class="notification-list" data-notification-list aria-live="polite"></div><p class="notification-empty" data-notification-empty hidden>Você não tem novas notificações.</p><div class="notification-panel-footer"><button type="button" data-mark-all>Marcar todas como lidas</button></div></div></div>
@@ -385,11 +385,15 @@
       <div class="pitch-actions">
         <a class="pitch-primary" href="https://github.com/imHiisa/elasconectam" target="_blank" rel="noopener noreferrer">Repositório no GitHub <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
         <a class="pitch-secondary" href="./Pitch%20-%20elasconectam.pdf" download="Pitch - elasconectam.pdf">Baixar pitch em PDF</a>
+
       </div>
     </div>
   </div>
-  <div class="pitch-video" id="pitch-video">
-    <div class="pitch-poster"><span class="pitch-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3.5v17L21 12z"/></svg></span><strong>Vídeo de apresentação</strong><small>Em breve no YouTube</small></div>
+  <div class="pitch-video has-video" id="pitch-video">
+    <video controls playsinline preload="metadata" aria-label="Vídeo de apresentação do ElasConectam">
+      <source src="./Pitch%20Elas%20Conectam.mp4" type="video/mp4">
+      Seu navegador não suporta este vídeo. <a href="./Pitch%20Elas%20Conectam.mp4">Abrir vídeo MP4</a>
+    </video>
   </div>
 </div></section>
 <section class="pitch-content" id="proposta" aria-labelledby="proposta-title"><div class="wrap">
@@ -470,19 +474,6 @@
         document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
       }
     })();
-  </script><script>(()=>{const key="elasconectam-notifications-demo",panel=document.querySelector(".notification-popover"),list=panel?.querySelector("[data-notification-list]"),empty=panel?.querySelector("[data-notification-empty]"),badge=document.querySelector(".notification-dot"),unreadLabel=panel?.querySelector("[data-unread-label]");if(!panel||!list)return;const seed=[{id:"welcome",title:"Bem-vinda ao ElasConectam!",message:"Explore vagas, cursos, eventos e conversas para dar seu próximo passo.",time:"Agora",read:false},{id:"profile",title:"Seu espaço profissional",message:"Complete seu perfil para reunir interesses, favoritos e publicações.",time:"Hoje",read:false},{id:"community",title:"A comunidade está aberta",message:"Compartilhe uma dúvida ou deixe um comentário no fórum.",time:"Hoje",read:false}];const read=()=>{try{const value=localStorage.getItem(key);if(value!==null)return JSON.parse(value)}catch{}return seed};const write=items=>{try{localStorage.setItem(key,JSON.stringify(items))}catch{}};let items=read();if(!Array.isArray(items))items=seed;const render=()=>{list.replaceChildren();const unread=items.filter(item=>!item.read).length;if(badge){badge.textContent=String(unread);badge.hidden=unread===0;document.querySelector(".notification-button")?.setAttribute("aria-label",unread?`Notificações: ${unread} não lidas`:"Notificações")}if(unreadLabel)unreadLabel.textContent=unread?`${unread} não lida${unread===1?"":"s"}:`:"Tudo lido";empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement("article");row.className="notification-item"+(item.read?"":" is-unread");const heading=document.createElement("h3");heading.textContent=item.title;const message=document.createElement("p");message.textContent=item.message;const time=document.createElement("time");time.textContent=item.time||"Agora";const actions=document.createElement("div");actions.className="notification-actions";if(!item.read){const mark=document.createElement("button");mark.type="button";mark.textContent="Marcar como lida";mark.addEventListener("click",()=>{items=items.map(current=>current.id===item.id?{...current,read:true}:current);write(items);render()});actions.append(mark)}const remove=document.createElement("button");remove.type="button";remove.textContent="Apagar";remove.setAttribute("aria-label",`Apagar notificação: ${item.title}`);remove.addEventListener("click",()=>{items=items.filter(current=>current.id!==item.id);write(items);render()});actions.append(remove);row.append(heading,message,time,actions);list.append(row)})};panel.querySelector("[data-mark-all]")?.addEventListener("click",()=>{items=items.map(item=>({...item,read:true}));write(items);render()});window.addEventListener("storage",event=>{if(event.key===key){items=read();render()}});render()})();</script><script>
-// Após publicar no YouTube, informe o ID do vídeo.
-const youtubeVideoId = "";
-if (/^[A-Za-z0-9_-]{11}$/.test(youtubeVideoId)) {
- const container = document.getElementById("pitch-video");
- const frame = document.createElement("iframe");
- frame.src = "https://www.youtube-nocookie.com/embed/" + youtubeVideoId;
- frame.title = "Pitch de apresentação do ElasConectam";
- frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
- frame.allowFullscreen = true;
- container.classList.add("has-video");
- container.replaceChildren(frame);
-}
-</script>
+  </script><script>(()=>{const key="elasconectam-notifications-demo",panel=document.querySelector(".notification-popover"),list=panel?.querySelector("[data-notification-list]"),empty=panel?.querySelector("[data-notification-empty]"),badge=document.querySelector(".notification-dot"),unreadLabel=panel?.querySelector("[data-unread-label]");if(!panel||!list)return;const seed=[{id:"welcome",title:"Bem-vinda ao ElasConectam!",message:"Explore vagas, cursos, eventos e conversas para dar seu próximo passo.",time:"Agora",read:false},{id:"profile",title:"Seu espaço profissional",message:"Complete seu perfil para reunir interesses, favoritos e publicações.",time:"Hoje",read:false},{id:"community",title:"A comunidade está aberta",message:"Compartilhe uma dúvida ou deixe um comentário no fórum.",time:"Hoje",read:false}];const read=()=>{try{const value=localStorage.getItem(key);if(value!==null)return JSON.parse(value)}catch{}return seed};const write=items=>{try{localStorage.setItem(key,JSON.stringify(items))}catch{}};let items=read();if(!Array.isArray(items))items=seed;const render=()=>{list.replaceChildren();const unread=items.filter(item=>!item.read).length;if(badge){badge.textContent=String(unread);badge.hidden=unread===0;document.querySelector(".notification-button")?.setAttribute("aria-label",unread?`Notificações: ${unread} não lidas`:"Notificações")}if(unreadLabel)unreadLabel.textContent=unread?`${unread} não lida${unread===1?"":"s"}:`:"Tudo lido";empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement("article");row.className="notification-item"+(item.read?"":" is-unread");const heading=document.createElement("h3");heading.textContent=item.title;const message=document.createElement("p");message.textContent=item.message;const time=document.createElement("time");time.textContent=item.time||"Agora";const actions=document.createElement("div");actions.className="notification-actions";if(!item.read){const mark=document.createElement("button");mark.type="button";mark.textContent="Marcar como lida";mark.addEventListener("click",()=>{items=items.map(current=>current.id===item.id?{...current,read:true}:current);write(items);render()});actions.append(mark)}const remove=document.createElement("button");remove.type="button";remove.textContent="Apagar";remove.setAttribute("aria-label",`Apagar notificação: ${item.title}`);remove.addEventListener("click",()=>{items=items.filter(current=>current.id!==item.id);write(items);render()});actions.append(remove);row.append(heading,message,time,actions);list.append(row)})};panel.querySelector("[data-mark-all]")?.addEventListener("click",()=>{items=items.map(item=>({...item,read:true}));write(items);render()});window.addEventListener("storage",event=>{if(event.key===key){items=read();render()}});render()})();</script>
 <script src="./accessibility.js"></script><script defer src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 </body></html>
